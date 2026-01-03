@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Checker | Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card">
+            <h1>Age Calculator</h1>
+            <div class="input-group">
+                <label for="date-input">Enter your Birth Date</label>
+                <input type="date" id="date-input">
+                <button id="calc-btn">Calculate Age</button>
+            </div>
+            
+            <div class="result-container" id="result">
+                <div class="result-item">
+                    <span class="number" id="years">--</span>
+                    <span class="label">Years</span>
+                </div>
+                <div class="result-item">
+                    <span class="number" id="months">--</span>
+                    <span class="label">Months</span>
+                </div>
+                <div class="result-item">
+                    <span class="number" id="days">--</span>
+                    <span class="label">Days</span>
+                </div>
+            </div>
+            <p id="error-msg" class="error"></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
